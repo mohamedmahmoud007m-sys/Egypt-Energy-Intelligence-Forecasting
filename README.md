@@ -21,10 +21,16 @@ streamlit run app.py
 ## Cloud Deployment (Streamlit Community Cloud)
 - **Main file path:** `app.py` (or `streamlit_app.py`)
 - **Self-contained inference:** Automatically runs the trained XGBoost model and Parquet data engine in-process (`XGBoost Engine · Cloud Ready`) when no external FastAPI `API_URL` secret is configured.
+## Project material
+The deck, the documentation, the Tableau workbook, the Power BI workbooks and the data files live in this repository's release, **v1.0-data**:
+https://github.com/mohamedmahmoud007m-sys/Egypt-Energy-Intelligence-Forecasting/releases/tag/v1.0-data
 
-## Project material in this repository
-- `docs/` — the full project deck (PPTX and PDF) and the 108-page documentation PDF.
-- `notebooks/` — the cleaning, exploratory and XGBoost forecasting notebooks.
-- `model/` — the Power BI model (`model.bim`), the modelling guide workbook and the Tableau workbook.
-- `data/` — the four dimension tables, the forecast-accuracy and model-comparison tables, and the real-data sources workbook.
-- The two oversized fact files are **not** in the repository because they exceed GitHub's 100 MB file limit: `Fact_Energy.csv` (249 MB) and `eehc_hourly_predictions_by_gov_2025_2028.csv` (100 MB). Both live in the project's shared Drive folder.
+- the full project deck, PPTX and PDF, and the 108-page documentation PDF
+- the Tableau workbook (`EEHC-Tableau.twbx`) and the two Power BI workbooks
+- `Fact_Weather_Hourly_part1.csv` and `Fact_Weather_Hourly_part2.csv`, plus the project material bundle
+- the two oversized fact files, `EEHC_Fact_Energy.csv` (249 MB) and `eehc_hourly_predictions_by_gov_2025_2028.csv` (100 MB), are also in the project's shared Drive folder while their upload to the release is being finished
+
+Still in the tree:
+- `notebooks/` - the cleaning, exploratory and XGBoost forecasting notebooks
+- `model/` - the Power BI model (`model.bim`) and the modelling guide workbook
+- `data/` - the four dimension tables, the forecast-accuracy and model-comparison tables, and the real-data sources workbook
